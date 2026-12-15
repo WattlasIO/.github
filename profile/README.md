@@ -25,9 +25,9 @@
 
 ## What Wattlas is
 
-[Wattlas](https://wattlas.io) is a US-only tracker of data center projects that are not open yet: announced, zoning filed, zoning approved, site permit, building permit, and under construction. Every project in the pipeline is linked to at least one official public record (permits, zoning cases, utility and regulatory filings, state incentive agreements, or corporate filings). Press releases and third-party tracker listings alone never advance a project's stage.
+[Wattlas](https://wattlas.io/) tracks US data center projects from the first public filing through construction. Each pipeline stage links to a permit, zoning case or other official record. A press release alone cannot move a project forward.
 
-Built for sales and business development teams selling into data center construction (generators, switchgear, cooling, electrical and mechanical contractors, engineering firms, land and power brokers), as well as grid analysts, developers, utilities, journalists, and researchers. Published, self-serve pricing — no sales call required. Inspect full unlocked records on the [sample page](https://wattlas.io/sample).
+[Wattlas Pro](https://wattlas.io/pricing/) opens the campus filings, utility records and grid data. Take [Stafford Technology Campus](https://wattlas.io/sample/#va). The developer names Dominion Energy as the supplier. The county filing names West Substation and gives no voltage. The 230 kV line is at Cranes Corner, the nearest mapped substation.
 
 ---
 
